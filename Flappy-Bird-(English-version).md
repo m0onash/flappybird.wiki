@@ -18,7 +18,7 @@ Player progress is stored locally using a database on the user's computer. Unlik
 
 ## Project Goals
 
-* The main goals of this project are to:
+The main goals of this project are to:
 
 * Develop a functional game inspired by Flappy Bird.
 
