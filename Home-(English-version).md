@@ -35,4 +35,4 @@ Developed by: Romer Sebastian Diaz Sanchez
 
 advised by: Vini
 
-version 1.0 octuber 2026
+version 1.0 October 2026
