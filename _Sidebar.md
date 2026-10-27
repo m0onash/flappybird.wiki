@@ -3,4 +3,4 @@
 
 [Requirements (English)](RequirementsEn)
 
-[Conceptual design](Conceptualdesign)
+[Conceptual design](docs/diagram.md)
