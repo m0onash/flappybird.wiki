@@ -22,3 +22,11 @@ Los principales objetivos de este proyecto son:
 * Gestionar el proyecto y sus dependencias con Maven.
 * Implementar la persistencia de datos local.
 * Aplicar los principios SOLID para mejorar la calidad y la mantenibilidad del código.
+
+Desarrollado por:
+Romer Sebastian Diaz Sanchez 
+
+Asesorado por:
+Vini
+
+version 1.0 octubre 2026
