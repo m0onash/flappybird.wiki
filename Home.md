@@ -1,32 +1,24 @@
-# Flappy Bird — Game Project
-## Overview
-This project is a desktop game inspired by Flappy Bird, developed using Java and Maven as part of a class project. The main objective is to control a character while avoiding obstacles for as long as possible, trying to achieve the highest score.
+# Flappy Bird — Proyecto de Juego
 
-The game includes a local database to save player progress directly on the computer. This allows saved data, such as scores or other progress information, to be preserved between game sessions without requiring cloud storage or an internet connection.
+## Descripción General
+Este proyecto es un juego de escritorio inspirado en Flappy Bird, desarrollado utilizando Java y Maven como parte de un proyecto de clase. El objetivo principal es controlar un personaje mientras se evitan obstáculos durante el mayor tiempo posible, intentando conseguir la puntuación más alta.
 
-## Technologies used:
-* Java: Main programming language used to develop the game.
+El juego incluye una base de datos local para guardar el progreso del jugador directamente en el ordenador. Esto permite conservar los datos guardados, como las puntuaciones u otra información de progreso, entre sesiones de juego sin necesidad de almacenamiento en la nube ni conexión a Internet.
 
-* Maven: Project management and build tool used to organize dependencies and simplify compilation.
+Tecnologías utilizadas:
+* Java: Lenguaje de programación principal utilizado para desarrollar el juego.
+* Maven: Herramienta de gestión de proyectos y compilación utilizada para organizar las dependencias y simplificar la compilación.
+* Base de datos: Utilizada para almacenar y recuperar localmente el progreso del jugador en el ordenador.
+* Principios SOLID: Aplicados como guía para diseñar un código limpio, modular, fácil de mantener y extensible.
 
-* Database: Used to store and retrieve player progress locally on the computer.
+## Persistencia
 
-* SOLID Principles: Applied as a guide for designing clean, modular, maintainable, and extensible code.
+El progreso del jugador se almacena localmente mediante una base de datos en el ordenador del usuario. A diferencia de los sistemas basados en la nube, esta implementación no depende de servidores remotos. La información almacenada puede recuperarse cuando se inicia el juego nuevamente, lo que permite al jugador seguir haciendo un seguimiento de su progreso.
 
-## Persistence
-
-Player progress is stored locally using a database on the user's computer. Unlike cloud-based systems, this implementation does not depend on remote servers. The stored information can be retrieved when the game is launched again, allowing the player to continue tracking their progress.
-
-## Project Goals
-
-* The main goals of this project are to:
-
-* Develop a functional game inspired by Flappy Bird.
-
-* Practice Java programming and object-oriented design.
-
-* Manage the project and its dependencies with Maven.
-
-* Implement local data persistence.
-
-* Apply SOLID principles to improve code quality and maintainability.
+## Objetivos del Proyecto
+Los principales objetivos de este proyecto son:
+* Desarrollar un juego funcional inspirado en Flappy Bird.
+* Practicar la programación en Java y el diseño orientado a objetos.
+* Gestionar el proyecto y sus dependencias con Maven.
+* Implementar la persistencia de datos local.
+* Aplicar los principios SOLID para mejorar la calidad y la mantenibilidad del código.
