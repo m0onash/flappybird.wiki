@@ -10,7 +10,11 @@
 |RQ07|El sistema deberá detectar las colisiones entre el pájaro y los obstáculos, y pasar al estado de fin de partida.|
 |RQ08|El sistema deberá guardar las estadísticas de los jugadores, como las puntuaciones y otros datos relevantes de la partida, en una base de datos local.|
 |RQ09|El sistema deberá recuperar y mostrar las estadísticas de los jugadores guardadas previamente.|
-|RQ10|El sistema deberá admitir un modo multijugador local para un máximo de tres jugadores, permitiendo que cada jugador controle un pájaro mediante asignaciones de teclas configurables o predefinidas.|
+|RQ10|El sistema deberá permitir que dos o tres jugadores jueguen simultáneamente en una misma sesión de juego, donde cada jugador controle un pájaro individual.|
+|RQ11|El sistema deberá asignar un conjunto independiente de controles de teclado a cada jugador, permitiendo que todos controlen sus respectivos pájaros de forma independiente.|
+|RQ12|El sistema deberá detectar las colisiones de cada pájaro de forma independiente y actualizar el estado del jugador correspondiente según sea necesario.|
+|RQ13|El sistema deberá registrar la puntuación y las estadísticas relevantes de la partida de cada jugador por separado.|
+|RQ14|El sistema deberá mostrar los resultados de la sesión multijugador, incluyendo la puntuación y el estado final de cada jugador.|
 
 # Requisitos no funcionales
 |ID|Requisito|
