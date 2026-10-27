@@ -3,4 +3,4 @@
 
 [Requirements (English)](RequirementsEn)
 
-[Conceptual design](https://github.com/m0onash/flappybird/blob/main/docs/class-diagram.md)
+[Conceptual design](https://github.com/m0onash/flappybird/blob/master/docs/diagram.md)
