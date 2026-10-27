@@ -12,9 +12,10 @@
 |RQ09|The system shall retrieve and display previously saved player statistics.|
 |RQ10|The system shall allow two or three players to play simultaneously in the same game session, with each player controlling an individual bird.|
 |RQ11|The system shall assign a separate set of key bindings to each player, allowing all players to control their birds independently.|
-|RQ12|The system shall detect collisions for each bird independently and update that player's state accordingly.|
-|RQ13|The system shall track each player's score and relevant gameplay statistics separately.|
-|RQ14|The system shall display the results of the multiplayer session, including each player's score and final status.|
+|RQ12|The system shall detect collisions for each player's bird independently.|
+|RQ13|When a bird collides with an obstacle, the system shall end that player's active run and display a game-over indication associated with that player, without interrupting the remaining players' gameplay.|
+|RQ14|The system shall track each player's score and relevant gameplay statistics separately.|
+|RQ15|The system shall display the results of the multiplayer session, including each player's score and final status.|
 
 # Non - Functional requirements 
 |ID|Requirement|
