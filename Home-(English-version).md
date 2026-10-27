@@ -1,3 +1,4 @@
+# Flappy Bird — Game Project
 ## Overview
 This project is a desktop game inspired by Flappy Bird, developed using Java and Maven as part of a class project. The main objective is to control a character while avoiding obstacles for as long as possible, trying to achieve the highest score.
 
