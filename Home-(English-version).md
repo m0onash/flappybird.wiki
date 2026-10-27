@@ -30,3 +30,9 @@ The main goals of this project are to:
 * Implement local data persistence.
 
 * Apply SOLID principles to improve code quality and maintainability.
+
+Developed by: Romer Sebastian Diaz Sanchez
+
+advised by: Vini
+
+version 1.0 octuber 2026
