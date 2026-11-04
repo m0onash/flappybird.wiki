@@ -8,3 +8,5 @@
 [Historia (Español)](HistoriaEs)
 
 [Story (English)](StoryEn)
+
+[Design](Design)
